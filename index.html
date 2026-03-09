@@ -1,0 +1,48 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Medication Manager Application</title>  
+    <style>  
+        body {  
+            font-family: Arial, sans-serif;  
+            background-color: #f4f4f4;  
+            margin: 0;  
+            padding: 0;  
+        }  
+        h1 {  
+            text-align: center;  
+            color: #333;  
+        }  
+        #medication-form {  
+            max-width: 600px;  
+            margin: 20px auto;  
+            padding: 20px;  
+            background: white;  
+            border-radius: 5px;  
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);  
+        }  
+    </style>  
+</head>  
+<body>  
+    <h1>Medication Manager Application</h1>  
+    <div id="medication-form">  
+        <form>  
+            <label for="medication-name">Medication Name:</label><br>  
+            <input type="text" id="medication-name" name="medication-name"><br><br>  
+            <label for="dosage">Dosage:</label><br>  
+            <input type="text" id="dosage" name="dosage"><br><br>  
+            <input type="submit" value="Add Medication">  
+        </form>  
+    </div>  
+    <script>  
+        document.querySelector('form').addEventListener('submit', function(event) {  
+            event.preventDefault();  
+            const medicationName = document.getElementById('medication-name').value;  
+            const dosage = document.getElementById('dosage').value;  
+            alert(`Medication: ${medicationName}, Dosage: ${dosage}`);  
+        });  
+    </script>  
+</body>  
+</html>
